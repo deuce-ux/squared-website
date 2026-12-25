@@ -1,5 +1,7 @@
 # CLAUDE.md — Squared Landing Page Build Guide
 
+> The home page (`index.html`, `home/`) has its own design, approved in Figma on 25 December 2026: dark, DM Sans, two-tone titles, plain JS and CSS, no animation libraries. Keep `data-pricing`, the `footer` and the `/signup` links, because `analytics.js` reads them. The guide below covers the other pages. The bookshop (`bookshop.html`, `home/shop.css`, `home/shop.js`) shares this design. It is not selling yet: `open` in `home/books.js` turns on prices, the basket and ordering. The books live in that file; it uses no database and takes no payment.
+
 This file governs every decision made when building the Squared landing page.
 Read this before touching any code. Follow it exactly.
 
@@ -13,7 +15,7 @@ Read this before touching any code. Follow it exactly.
 |-------------------|-----------|------------------------------------------------------------|
 | Orange (Primary)  | `#F67A3E` | Hero bg, nav pill bg, primary CTA buttons, key highlights  |
 | Cream (Primary)   | `#FFF1E0` | Text on dark bg, card backgrounds, light section bg        |
-| Dark (Background) | `#0E0E0E` | Page background (matches Bean Studio's dark body)          |
+| Dark (Background) | `#0E0E0E` | Page background          |
 | Blue (Accent)     | `#99B8F1` | Accent highlights, one feature card, tags                  |
 | Pink (Accent)     | `#EF97BF` | Accent highlights, one feature card, inline text highlights|
 | Yellow (Accent)   | `#FCCA59` | Accent highlights, one feature card, Member of Month badge |
@@ -43,7 +45,7 @@ Read this before touching any code. Follow it exactly.
 **Typography rules:**
 - All headings use extremely tight letter-spacing (`-tracking-wider` equivalent).
 - Large display text often has words on separate lines for dramatic effect.
-- Inline accent: wrap key words in a colored `<span>` with bg highlight (like Bean Studio's pink highlight on "Talented.").
+- Inline accent: wrap key words in a colored `<span>` with bg highlight.
 - Uppercase labels use wide tracking and small size (nav labels, footer).
 
 ### 1.3 Spacing & Layout
@@ -57,7 +59,7 @@ Read this before touching any code. Follow it exactly.
 
 ### 1.4 Nav Style
 
-Modeled directly after Bean Studio's floating pill nav:
+Floating pill nav:
 
 - `position: fixed; top: 0; width: 100%; z-index: 50`
 - Outer wrapper: full width with `p-8` padding
@@ -83,7 +85,7 @@ Modeled directly after Bean Studio's floating pill nav:
 
 ### 1.6 Animation & Motion
 
-All animations modeled after Bean Studio's scroll-reveal approach. Implement with vanilla JS `IntersectionObserver` + CSS transitions (no heavy GSAP dependency unless preferred).
+Implement animations with vanilla JS `IntersectionObserver` + CSS transitions (no heavy GSAP dependency unless preferred).
 
 | Animation          | Trigger        | Implementation                                              |
 |--------------------|----------------|-------------------------------------------------------------|
@@ -110,7 +112,7 @@ All animations modeled after Bean Studio's scroll-reveal approach. Implement wit
 
 ### 1.8 Texture / Background Effects
 
-- Main background: flat `#0E0E0E` (no grain needed — keep it clean like Bean Studio)
+- Main background: flat `#0E0E0E` (no grain needed, keep it clean)
 - Hero section: `#F67A3E` (solid orange panel, large rounded corners)
 - Section dividers: thin `border-top: 1px solid rgba(255,241,224,0.15)`
 - Cards on dark bg: `background: rgba(255,241,224,0.04); border: 1px solid rgba(255,241,224,0.12)`
@@ -248,7 +250,7 @@ The following 10 sections form the complete page, in order.
 - Left: "Covenant, Founder · Squared"
 - Center or right: Social links (X/Twitter), WhatsApp contact
 - Bottom: "2025 © Squared. All rights reserved." — uppercase, tiny, wide tracking
-- Same layout pattern as Bean Studio footer (compact, two-column)
+- Compact, two-column
 
 ---
 
