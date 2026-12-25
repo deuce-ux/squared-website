@@ -22,7 +22,7 @@ main{padding-top:112px;padding-bottom:160px;min-height:80vh}
 .vol.in:before,.vol.in:after{visibility:visible}
 .plain{display:flex;flex-direction:column;justify-content:space-between;width:100%;aspect-ratio:2/3;padding:20px;border-radius:2px 4px 4px 2px;background:var(--pill);font-size:20px;line-height:26px;font-weight:500} .plain small{font-size:14px;line-height:20px;font-weight:400;color:var(--mute)}
 @media(hover:hover){.books a:hover .vol{--turn:-24deg}}
-.books b{display:block;margin-top:20px;line-height:22px;text-wrap:balance} .books small{display:flex;justify-content:space-between;gap:12px;margin-top:6px;font-size:15px;line-height:21px;color:var(--mute)} .books small span:last-child{flex:none}
+.books b{display:block;margin-top:20px;line-height:22px;text-wrap:balance} .books small{display:flex;justify-content:space-between;gap:12px;margin-top:6px;font-size:15px;line-height:21px;color:var(--mute)} .books small span+span{flex:none}
 .none{padding:40px 0;color:var(--mute);font-size:19px}
 
 dialog{border:0;color:var(--text);background:var(--card);overscroll-behavior:contain;outline:0} dialog::backdrop{background:rgba(0,0,0,.72)}
