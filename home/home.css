@@ -55,7 +55,7 @@ header nav a:not(.btn):hover,footer a:hover{color:var(--text)}
 
 .doodle{position:absolute;color:var(--orange);pointer-events:none;transition:opacity .2s} .doodle s{position:absolute;white-space:nowrap;font:40px/1.2 "Gochi Hand",cursive;transform:rotate(-5deg)} .doodle b{font-weight:400} .doodle svg{position:absolute;overflow:visible} .doodle path{fill:none;stroke:currentColor;stroke-width:5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1 1.1}
 .n{display:none!important}
-.motion .doodle s{clip-path:inset(-20% 100% -20% -5%)} .motion .doodle path{stroke-dashoffset:1.05}
+.motion .doodle s{clip-path:inset(-20% 110% -20% -5%)} .motion .doodle path{stroke-dashoffset:1.05}
 .motion .doodle.on s{clip-path:inset(-20% -5% -20% -5%);transition:clip-path .7s ease-out} .motion .doodle.on path{stroke-dashoffset:0;transition:stroke-dashoffset .7s .6s ease-in-out} .motion .doodle.on path:last-child{transition:stroke-dashoffset .25s 1.25s ease-out}
 .motion .doodle.gone s{clip-path:inset(-20% -5% -20% 105%);transition:clip-path .35s ease-in} .motion .doodle.gone path,.motion .doodle.gone path:last-child{stroke-dashoffset:-1.05;transition:stroke-dashoffset .45s .1s ease-in}
 html:not(.motion) .doodle.gone{display:none}
