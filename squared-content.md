@@ -125,7 +125,7 @@ Minimum: Post goals at least 3 out of 4 weeks per month
 * Week 2 of silence: Covenant reaches out personally.
 * No response by end of week 2: We'll assume you're no longer interested and free up your spot.
 3. Payment
-₦4,000/month keeps everything running. If you're going to be late, just reach out. Communication is everything. Don't go silent.
+₦3,000/month, or ₦1,500 every two weeks, keeps everything running. If you're going to be late, just reach out. Communication is everything. Don't go silent.
 4. Community Standards
 Zero tolerance for disrespect, spam, or harassment. One warning. If it continues, you're out.
 Grace & Communication Policy

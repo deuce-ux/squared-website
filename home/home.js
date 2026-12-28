@@ -144,11 +144,11 @@ if (motion) {
 
 /* One price at a time. Changing how often you pay rolls the number over. */
 {
-  const box = $("[data-plan]"), price = $("[data-price]"), note = $("[data-note]"), bar = $(".switch", box), thumb = $("i", bar), tabs = $$("[data-every]"), from = $("[data-from]");
-  const ways = { month: ["₦3,000", "₦1,000 less than paying weekly"], two: ["₦2,000", "₦4,000 over a month"], week: ["₦1,000", "₦4,000 over a month"], out: ["$5.99", ""] };
+  const box = $("[data-plan]"), price = $("[data-price]"), bar = $(".switch", box), thumb = $("i", bar), tabs = $$("[data-every]"), from = $("[data-from]");
+  const ways = { month: "₦3,000", two: "₦1,500", out: "$5.99" };
   let every = "month", abroad = false, shape = "";
   const show = () => {
-    const [text, line] = ways[abroad ? "out" : every], digits = [...text];
+    const text = ways[abroad ? "out" : every], digits = [...text];
     if (digits.map((c) => (/\d/.test(c) ? 0 : c)).join("") !== shape) {
       shape = digits.map((c) => (/\d/.test(c) ? 0 : c)).join("");
       price.innerHTML = `<span class="hide"></span>` + digits.map((c) => (/\d/.test(c) ? `<span class="roll" aria-hidden="true"><u>${[..."0123456789"].map((d) => `<span>${d}</span>`).join("")}</u></span>` : `<span aria-hidden="true">${c}</span>`)).join("");
@@ -158,14 +158,13 @@ if (motion) {
     const rolls = $$("u", price);
     digits.filter((c) => /\d/.test(c)).forEach((c, i) => { rolls[i].style.transform = `translateY(-${c * 10}%)`; });
     fitDigits();
-    note.textContent = line || "\u00a0";
     bar.classList.toggle("one", abroad);
     from.textContent = abroad ? "Paying from Nigeria?" : "Paying from outside Nigeria?";
     tabs.forEach((t) => { t.hidden = abroad && t.dataset.every !== "month"; t.setAttribute("aria-pressed", String(t.dataset.every === every)); });
     slide();
   };
   // each number takes its own width, so a thin 1 leaves no gap
-  const fitDigits = () => { const text = ways[abroad ? "out" : every][0].replace(/\D/g, ""); $$(".roll", price).forEach((r, i) => { r.style.width = `${$$("span", r)[text[i]].getBoundingClientRect().width}px`; }); };
+  const fitDigits = () => { const text = ways[abroad ? "out" : every].replace(/\D/g, ""); $$(".roll", price).forEach((r, i) => { r.style.width = `${$$("span", r)[text[i]].getBoundingClientRect().width}px`; }); };
   const slide = () => { const on = tabs.find((t) => t.dataset.every === every); thumb.style.width = `${on.offsetWidth}px`; thumb.style.transform = `translateX(${on.offsetLeft}px)`; };
   tabs.forEach((t) => t.addEventListener("click", () => { every = t.dataset.every; show(); }));
   from.addEventListener("click", () => { abroad = !abroad; every = "month"; show(); });
