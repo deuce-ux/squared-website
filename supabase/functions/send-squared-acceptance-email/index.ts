@@ -85,7 +85,7 @@ Deno.serve(async (req: Request) => {
   </td></tr>
 
   <tr><td style="padding-bottom:12px;">
-    <p style="margin:0;font-size:16px;line-height:1.75;font-family:Arial,sans-serif;color:#1a1a1a;">Pay via Selar — you can choose to pay &#x20A6;4,000 monthly, &#x20A6;2,000 bi-weekly, or &#x20A6;1,000 weekly:</p>
+    <p style="margin:0;font-size:16px;line-height:1.75;font-family:Arial,sans-serif;color:#1a1a1a;">Pay via Selar — you can choose to pay &#x20A6;3,000 monthly or &#x20A6;1,500 every two weeks:</p>
   </td></tr>
 
   <!-- Selar CTA -->
@@ -111,7 +111,7 @@ Deno.serve(async (req: Request) => {
       </tr>
       <tr style="background:#ffffff;">
         <td style="padding:12px 18px;font-family:Arial,sans-serif;font-size:13px;color:#999;">Amount</td>
-        <td style="padding:12px 18px;font-family:Arial,sans-serif;font-size:14px;font-weight:700;color:#F67A3E;">&#x20A6;4,000 (Monthly)</td>
+        <td style="padding:12px 18px;font-family:Arial,sans-serif;font-size:14px;font-weight:700;color:#F67A3E;">&#x20A6;3,000 (Monthly)</td>
       </tr>
     </table>
   </td></tr>

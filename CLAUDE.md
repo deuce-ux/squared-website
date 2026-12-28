@@ -139,7 +139,7 @@ Implement animations with vanilla JS `IntersectionObserver` + CSS transitions (n
 - Not toxic grind culture. Fun + accountability coexist.
 - The unit is the SQUAD (5 people). This is the core social unit.
 - Focus sessions (90 min, 3x/week) are the main ritual.
-- Price: ₦4,000/month
+- Price: ₦3,000/month or ₦1,500 every two weeks
 
 ### 2.3 Key Phrases to Use (straight from the content)
 - "Show up consistently"
@@ -181,7 +181,7 @@ The following 10 sections form the complete page, in order.
   - "Together." ← this word gets a Cream bg highlight or different treatment
 - Sub-copy: 1–2 sentences from the brand voice ("Productivity community for young people. No pressure. Just people who get it.")
 - Large pill CTA button: "Join Squared" (cream bg, dark text)
-- Possibly a secondary line: "₦4,000/month · Mon, Thu, Fri · 8PM"
+- Possibly a secondary line: "₦3,000/month · Mon, Thu, Fri · 8PM"
 
 ### Section 3: MARQUEE TICKER
 - Two rows, infinite scroll, opposite directions
@@ -229,7 +229,7 @@ The following 10 sections form the complete page, in order.
 ### Section 8: PRICING / JOIN CTA
 - Full-width section, Orange background panel (large rounded corners)
 - Big heading: "Ready to Join?" or "Stop Scrolling. Start Showing Up."
-- Price callout: "₦4,000 / month" — large, prominent
+- Price callout: "₦3,000 / month" — large, prominent
 - 3 quick bullet points of what you get
 - Big CTA button: "Join Squared" (dark pill)
 - Secondary note: "Payment by the 5th of each month"

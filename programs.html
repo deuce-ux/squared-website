@@ -496,10 +496,10 @@
             <!-- Price -->
             <div class="sqc-price-block">
               <div class="sqc-price-row">
-                <span class="sqc-price" id="sqcPrice">₦4,000</span>
+                <span class="sqc-price" id="sqcPrice">₦3,000</span>
                 <span class="sqc-per-month">/month</span>
               </div>
-              <p class="sqc-price-note">Paid monthly. Cancel anytime.</p>
+              <p class="sqc-price-note">Or ₦1,500 every two weeks. Cancel anytime.</p>
             </div>
 
             <!-- Buttons -->
@@ -720,12 +720,6 @@
             '</div>';
           }).join('');
         }
-      }
-
-      /* Price */
-      if (prog.price != null) {
-        var priceEl = document.getElementById('sqcPrice');
-        if (priceEl) priceEl.textContent = fmtPrice(prog.price);
       }
 
       /* Image */
