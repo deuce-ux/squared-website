@@ -1,3 +1,6 @@
 {
-  "cleanUrls": true
+  "cleanUrls": true,
+  "redirects": [
+    { "source": "/call", "destination": "https://meet.google.com/svr-qndw-ujg", "permanent": false }
+  ]
 }
